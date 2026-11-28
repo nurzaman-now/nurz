@@ -5,6 +5,6 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - .:/usr/share/nginx/html:ro
+      - ./out:/usr/share/nginx/html/nurz:ro
       - ./nginx/conf.d:/etc/nginx/conf.d
     restart: unless-stopped
